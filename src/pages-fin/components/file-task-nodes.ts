@@ -95,7 +95,7 @@ export const FILE_TASK_NODES: FileTaskNodeConfig[] = [
     code: 'invoice_ledger',
     title: '发票明细账',
     authPrefix: 'fin:invoice-ledger',
-    formAlert: '上传发票台账与明细账，系统按发票号匹配发票是否已入账。',
+    formAlert: '上传发票台账与明细账，系统按合同号/期次把税额与明细账贷方比对，红字与蓝字相抵的对单列「红冲对冲」留痕。',
     inputs: [
       { slot: 'invoice', label: '发票台账', required: true, fileType: ['xls', 'xlsx'] },
       { slot: 'ledger', label: '明细账', required: true, fileType: ['xls', 'xlsx'] },
