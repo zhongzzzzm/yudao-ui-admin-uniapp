@@ -212,7 +212,7 @@ pnpm type-check  # vue-tsc 类型检查
 | [`AGENTS.md`](./AGENTS.md) | 移动端分包、HTTP、上游合并等协作约定 |
 | [`docs/base/`](./docs/base/) | unibest 上游文档：请求封装、环境变量、i18n、样式、图标等 |
 | [`docs/merge/`](./docs/merge/) | 与 unibest 上游的月度合并计划 |
-| 仓库根 `docs/README.md` | 全仓文档地图（L0 总纲 → L1 规范 → L2 模块 → L3 设计） |
+| 仓库根 `ganfanren-docs/README.md` | 全仓文档地图（L0 总纲 → L1 规范 → L2 模块 → L3 设计） |
 
 ## 📄 开源协议
 
