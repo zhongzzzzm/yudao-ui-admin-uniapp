@@ -145,7 +145,7 @@ pnpm dev:app
 ./start.sh app-android     # Android App
 ```
 
-> dev 服务请在终端内自行启动 / 重启；改动完成后以 `pnpm lint`、`pnpm type-check` 通过为交付标准。
+> dev 服务可按需由 agent 后台启动用于页面核对，验证后自行停止；人工开发时在终端自行启动 / 重启。改动完成后以 `pnpm lint`、`pnpm type-check` 通过为交付标准。
 
 H5 默认直连 `VITE_SERVER_BASEURL`（`http://localhost:48080/admin-api`，对应本地后端）。需要走 Vite 代理时，把 `env/.env` 里的 `VITE_APP_PROXY_ENABLE` 置为 `true`，请求会转发到 `VITE_SERVER_BASEURL`。
 

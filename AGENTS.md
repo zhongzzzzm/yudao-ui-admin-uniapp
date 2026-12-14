@@ -9,7 +9,7 @@
 
 包管理器只用 pnpm（`preinstall` 强制），Node >= 20。
 
-⚠️ **dev 服务由用户自行在终端启动与重启，agent 一律不要执行 `pnpm dev:*` 等任何启动 / 重启命令**。改动完成后只需保证 lint / type-check 通过，热更新与重启由用户手动完成。
+⚠️ **dev 服务由 agent 按需自行启动**：H5 页面核对、联调或构建验证需要时直接后台启动 `pnpm dev:h5`（9800）或 `./start.sh h5`（会先停掉占端口的本项目实例），日志重定向到仓库外临时日志文件，验证完停掉自己启动的进程（确需保留时汇报启动命令、端口与 PID）。不 kill 无关进程，也不得对生产服务器执行启停。改动完成后仍须保证 lint / type-check 通过。
 
 - 开发：`pnpm dev:h5`、`pnpm dev:mp-weixin`（可加 `:test` / `:prod` 切换 mode）
 - 构建：`pnpm build:h5`、`pnpm build:mp-weixin`
