@@ -7,6 +7,6 @@
 
 | 分卷 | 内容 | 字符数 |
 | --- | --- | --- |
-| [01](15-faq-分册-01-wotui的toastdialog不生效.md) | 1. `wot-ui` 的 `toast` + `dialog` 不生效。 / 2. `uni-app` 插件市场的插件如何使用？ / 3. Vue-Official （ ` vue.volar` ） 使用哪个版本？ / 4. 为啥不用 `vant-ui`？ | 5519 |
-| [02](15-faq-分册-02-控制台报错pluginunimpusingcom.md) | 4. 控制台报错 `[plugin:uni:mp-using-component] Unexpected token S in JSON at position 208`。 / 5.不会 TypeScript 怎么办 / 6.微信小程序 `INVALID_LOGIN` | 925 |
+| [01](15-faq-分册-01-wotui的toastdialog不生效.md) | 1. `wot-ui` 的 `toast` + `dialog` 不生效。 / 2. `uni-app` 插件市场的插件如何使用？ / 3. Vue-Official （ ` vue.volar` ） 使用哪个版本？ / 4. 为啥不用 `vant-ui`？ | 5466 |
+| [02](15-faq-分册-02-控制台报错pluginunimpusingcom.md) | 5. 控制台报错 `[plugin:uni:mp-using-component] Unexpected token S in JSON at position 208`。 / 6.不会 TypeScript 怎么办 / 7.微信小程序 `INVALID_LOGIN` | 862 |
 

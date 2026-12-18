@@ -34,11 +34,11 @@ const handleClick = () => {
 
 ## 2. `uni-app` 插件市场的插件如何使用？
 
-`hbx` 模板可以直接引入，不在讨论范围内，下面描述的是 `普通模板`。
+`hbx` 模板可以直接引入，不在讨论范围内；下面说的是 `普通模板`。
 
-> 如果该插件支持 `npm` 安装，则直接安装即可，推荐统一使用 `pnpm` 安装。接着根据该插件的文档使用即可。
+> 插件支持 `npm` 安装的话，直接用 `pnpm` 安装，再照插件文档使用即可。
 
-下面描写的是不支持 `npm` 安装的插件。
+下面是不支持 `npm` 安装的插件。
 
 这里以 `sp-editor` 富文本插件为例，[插件地址](https://ext.dcloud.net.cn/plugin?id=14726)
 
@@ -52,7 +52,7 @@ const handleClick = () => {
 
 - 3. 整理插件文件夹名称，把 `sp-editor_1.3.7` 改为 `sp-editor`。
 
-> 不改会报错，因为内部代码都是用 `sp-editor` 不带版本号的。会导致查找文件失败。
+> 不改会报错：内部代码引用的是不带版本号的 `sp-editor`，会找不到文件。
 
 ![alt text](./assets/15-3.png)
 
@@ -241,13 +241,11 @@ function addLink(e) {
 
 ## 3. Vue-Official （ ` vue.volar` ） 使用哪个版本？
 
-`2025-05-22` 更新 ：经测试，最新可用版本为 `v2.2.8` ，`v2.2.10` 会报错。(可以关闭 vue.volar 的自动更新)
+`2025-05-22` 更新：经测试，最新可用版本为 `v2.2.8`，`v2.2.10` 会报错（可以关闭 vue.volar 的自动更新）。
 
 ![alt text](./assets/15-4.png)
 
 
 ## 4. 为啥不用 `vant-ui`？
 
-`vant-ui` 是 `WEB` 端 `UI 库`，不适用于 `uni-app`。
-
-`uni-app` 没有 `window`, `document` 等 `WEB API`，所以凡是使用 `WEB API` 的 `框架`、`UI 库` 等都不适用于 `uni-app`。
+`vant-ui` 是 `WEB` 端 `UI 库`。`uni-app` 没有 `window`、`document` 等 `WEB API`，凡是依赖 `WEB API` 的框架、UI 库等都不适用于 `uni-app`。
